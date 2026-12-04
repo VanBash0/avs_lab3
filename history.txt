@@ -1,0 +1,21 @@
+*   2249935 Merge branch 'feature2'
+|\  
+| * b9f01d6 feature2 change
+* |   6696f63 Merge branch 'feature1'
+|\ \  
+| * | bbe6917 feature1 change
+| |/  
+| * 59b4d01 add secrets.txt 5
+| * c662c65 add secrets.txt 4
+| * 3234562 add secrets.txt 3
+| | * b00b909 feat: add засыпашки to secrets.txt
+| | * 07c3958 add secrets.txt 5
+| | * 63a2016 add secrets.txt 4
+| | * 9f40159 add secrets.txt 3
+| |/  
+|/|   
+* | 7771236 feat: add засыпашки to secrets.txt
+|/  
+* 525aad5 add secrets.txt 2
+* 8f561c2 add secrets.txt 1
+* 02fb42f init
