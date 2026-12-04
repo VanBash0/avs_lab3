@@ -1,0 +1,91 @@
+    1  sudo apt update
+    2  date
+    3  timedatectl status
+    4  sudo timedatectl set-ntp true
+    5  sudo apt install openssh-server
+    6  sudo systemctl enable --now ssh
+    7  sudo poweroff
+    8  ls
+    9  sudo apt install git
+   10  curl -s https://raw.githubusercontent.com/itregernium/avs_lab3/refs/heads/main/lab3gen.sh | sh -s -- 465170
+   11  curl -fsSL "https://raw.githubusercontent.com/itregernium/avs_lab3/refs/heads/main/lab3gen.sh" | sh -s -- 465170
+   12  clear
+   13  curl -fsSL "https://raw.githubusercontent.com/itregernium/avs_lab3/refs/heads/main/lab3gen.sh" | sh -s -- 465170
+   14  curl -fsSL https://raw.githubusercontent.com/itregernium/avs_lab3/refs/heads/main/lab3gen.sh | sh -s -- 465170
+   15  sh ~/lab3gen.sh 465170
+   16  git config --global user.name "vanbash"
+   17  git config --global user.email "bashkovia@mail.ru"
+   18  sh ~/lab3gen.sh 465170
+   19  ls
+   20  cd lab3_repo_465170
+   21  ls
+   22  nano secrets.txt
+   23  git branch
+   24  cat secrets.txt
+   25  echo "засыпашки" >> secrets.txt
+   26  git status
+   27  git commit -m "feat: add засыпашки to secrets.txt"
+   28  git add secrets.txt
+   29  git commit -m "feat: add засыпашки to secrets.txt"
+   30  cat secrets.txt
+   31  echo "не засыпашки" >> secrets.txt
+   32  git add secrets.txt
+   33  git commit -m "feat: add не засыпашки to secrets.txt"
+   34  git branch gguf
+   35  git switch gguf
+   36  echo "засыпашки" >> secrets.txt
+   37  git add secrets.txt
+   38  git commit -m "feat: add засыпашки to secrets.txt"
+   39  git diff HEAD~1 HEAD
+   40  git diff HEAD~1 HEAD > diff.txt
+   41  git switch main
+   42  git log
+   43  git status
+   44  git reset --hard 525aad56094beb623581a30915492a495b7586f9
+   45  echo "засыпашки" >> secrets.txt
+   46  cat secrets.txt
+   47  git add secrets.txt
+   48  git commit -m "feat: add засыпашки to secrets.txt"
+   49  git switch gguf
+   50  git rebase main
+   51  nano secrets.txt
+   52  git rebase --continue
+   53  git add secrets.txt
+   54  git rebase --continue
+   55  git log
+   56  git branch
+   57  git switch main
+   58  git status
+   59  nano secrets.txt
+   60  git add secrets.txt
+   61  git rebase --continue
+   62  git status
+   63  nano secrets.txt
+   64  git add secrets.txt
+   65  git rebase --continue
+   66  git status
+   67  git switch main
+   68  git merge feature1
+   69  nano secrets.txt
+   70  git add secrets.txt
+   71  git merge --continue
+   72  git status
+   73  git merge feature2
+   74  nano secrets.txt
+   75  git add secrets.txt
+   76  git merge --continue
+   77  git status
+   78  git log
+   79  git branch release
+   80  git branch
+   81  git switch release
+   82  git merge main
+   83  git log --oneline --graph --all > history.txt
+   84  cat history.txt
+   85  git status
+   86  history
+   87  git status
+   88  git add diff.txt
+   89  git add history.txt
+   90  git commit -m "feat: add diff.txt and history.txt"
+   91  history > full_history.txt
